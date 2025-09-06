@@ -1,0 +1,27 @@
+{
+  "display_names": {
+    "Talent": "素質",
+    "Base": "基礎",
+    "Abl": "能力",
+    "Relation": "相性"
+  },
+  "ui_settings": {
+    "window_width": 1200,
+    "window_height": 800,
+    "font_family": "Helvetica",
+    "font_size": 10,
+    "theme": "default"
+  },
+  "data_settings": {
+    "auto_backup": true,
+    "backup_count": 5,
+    "auto_save": true,
+    "encoding": "utf-8"
+  },
+  "editor_settings": {
+    "show_id_column": true,
+    "show_comment_column": true,
+    "confirm_delete": true,
+    "batch_operation_warning": true
+  }
+}
